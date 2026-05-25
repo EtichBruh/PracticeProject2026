@@ -1,0 +1,23 @@
+@PracticeProject_HostAddress = http://localhost:5290
+
+GET {{PracticeProject_HostAddress}}/api/books
+Accept: application/json
+
+###
+
+GET {{PracticeProject_HostAddress}}/api/books/1
+Accept: application/json
+
+###
+
+POST {{PracticeProject_HostAddress}}/api/books
+Content-Type: application/json
+
+{
+  "title": "Евгений Онегин",
+  "author": "А. С. Пушкин",
+  "year": 1833,
+  "genre": "Роман в стихах",
+  "status": "Available",
+  "description": "Классика русской литературы."
+}
